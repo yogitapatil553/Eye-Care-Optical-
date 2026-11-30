@@ -139,7 +139,7 @@ const AboutPage = ({ onOpenAppointment }) => {
                 <span className="badge bg-primary text-white mb-2">1st Branch</span>
                 <h4 className="h5 fw-bold text-dark mb-2">Kisan Chowk Branch</h4>
                 <p className="text-muted small mb-3">{DEFAULT_STORE_SETTINGS.branch1}</p>
-                <div className="small text-secondary mb-1">🕒 Open: 10:00 AM - 09:30 PM (7 Days)</div>
+                <div className="small text-secondary mb-1">🕒 Open: 10:00 AM - 08:00 PM (Mon - Sat)</div>
                 <div className="small text-secondary">📞 Contact: {DEFAULT_STORE_SETTINGS.phone}</div>
               </div>
             </div>
@@ -148,7 +148,7 @@ const AboutPage = ({ onOpenAppointment }) => {
                 <span className="badge bg-success text-white mb-2">2nd Branch</span>
                 <h4 className="h5 fw-bold text-dark mb-2">Dasara Chowk Branch</h4>
                 <p className="text-muted small mb-3">{DEFAULT_STORE_SETTINGS.branch2}</p>
-                <div className="small text-secondary mb-1">🕒 Open: 10:00 AM - 09:30 PM (7 Days)</div>
+                <div className="small text-secondary mb-1">🕒 Open: 10:00 AM - 08:00 PM (Mon - Sat)</div>
                 <div className="small text-secondary">📞 Contact: {DEFAULT_STORE_SETTINGS.altPhone}</div>
               </div>
             </div>

@@ -97,7 +97,7 @@ const ProductsPage = ({ initialCategory = "all" }) => {
           <h1 className="h2 fw-bold text-dark mb-2">Eyewear & Optical Products</h1>
           <p className="text-muted small mx-auto" style={{ maxWidth: "650px" }}>
             Explore high-grade spectacle frames, sunglasses, computer blue-block glasses, and contact lenses.
-            Try in-store at our <strong>Miraj Kisan Chowk</strong> & <strong>Shivaji Maharaj Chowk</strong> branches.
+            Try in-store at our <strong>Miraj Kisan Chowk</strong> & <strong>Chhatrapati Shivaji Maharaj Chowk</strong> branches.
           </p>
         </div>
 

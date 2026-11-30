@@ -333,7 +333,7 @@ Can I try this frame at your shop?`;
             </div>
         </div>
         <div class="modal-footer bg-light justify-content-between">
-            <span class="small text-muted"><i class="fas fa-store me-1"></i>Available for trial at both Miraj branches (Kisan Chowk & Shivaji Maharaj Chowk)</span>
+            <span class="small text-muted"><i class="fas fa-store me-1"></i>Available for trial at both Miraj branches (Kisan Chowk & Chhatrapati Shivaji Maharaj Chowk)</span>
             <button type="button" class="btn btn-sm btn-secondary" data-bs-dismiss="modal">Close</button>
         </div>
     `;

@@ -25,33 +25,33 @@ const Header = ({ onOpenAppointment }) => {
 
   return (
     <>
-      {/* Top Announcement Bar */}
-      <div className="top-bar text-white py-1 d-none d-lg-block" style={{ backgroundColor: "#07203a", fontSize: "0.82rem" }}>
-        <div className="container d-flex justify-content-between align-items-center">
-          <div className="d-flex align-items-center gap-4">
-            <span className="d-flex align-items-center gap-1">
-              <MapPin size={14} className="text-info" />
+      {/* Top Announcement Bar - Visible on Mobile, Tablet & Desktop */}
+      <div className="top-bar text-white py-1" style={{ backgroundColor: "#07203a", fontSize: "0.80rem" }}>
+        <div className="container d-flex flex-wrap justify-content-between align-items-center gap-1">
+          <div className="d-flex align-items-center gap-2 flex-wrap w-100 w-lg-auto justify-content-center justify-content-lg-start">
+            <span className="d-flex align-items-center gap-1 text-center text-lg-start">
+              <MapPin size={13} className="text-info flex-shrink-0" />
               <span>
                 <strong>{t("topBranch1")}</strong> {DEFAULT_STORE_SETTINGS.branch1} &nbsp;|&nbsp;
                 <strong>{t("topBranch2")}</strong> {DEFAULT_STORE_SETTINGS.branch2}
               </span>
             </span>
           </div>
-          <div className="d-flex align-items-center gap-3">
-            <span className="d-flex align-items-center gap-1 text-light">
-              <Clock size={14} className="text-warning" />
+          <div className="d-flex align-items-center gap-3 mx-auto mx-lg-0 justify-content-center">
+            <span className="d-none d-sm-flex align-items-center gap-1 text-light">
+              <Clock size={13} className="text-warning flex-shrink-0" />
               <span>{t("topTimings")}</span>
             </span>
             <a
               href={`tel:${DEFAULT_STORE_SETTINGS.phone.replace(/\s+/g, "")}`}
               className="text-white text-decoration-none d-flex align-items-center gap-1"
             >
-              <Phone size={14} className="text-success" />
+              <Phone size={13} className="text-success flex-shrink-0" />
               <span>{DEFAULT_STORE_SETTINGS.phone}</span>
             </a>
 
             {/* Language Switcher in Topbar */}
-            <div className="d-inline-flex align-items-center gap-1 ms-2 ps-2 border-start border-secondary border-opacity-50">
+            <div className="d-none d-sm-inline-flex align-items-center gap-1 ms-1 ps-2 border-start border-secondary border-opacity-50">
               <Globe size={13} className="text-info" />
               <div className="btn-group btn-group-sm rounded-pill overflow-hidden border border-secondary border-opacity-50" style={{ padding: "1px" }}>
                 <button
@@ -96,18 +96,18 @@ const Header = ({ onOpenAppointment }) => {
       <header className="navbar navbar-expand-xl navbar-light bg-white sticky-top shadow-sm py-2">
         <div className="container">
           {/* Logo & Brand */}
-          <Link to="/" className="navbar-brand d-flex align-items-center gap-2 m-0">
+          <Link to="/" className="navbar-brand d-flex align-items-center gap-2 m-0" style={{ minWidth: 0 }}>
             <img
               src={logoImg}
               alt="Eye Care Optical Logo"
-              className="rounded-2 object-fit-contain shadow-xs"
+              className="rounded-2 object-fit-contain shadow-xs flex-shrink-0"
               style={{ height: "46px", width: "auto" }}
             />
-            <div>
+            <div style={{ minWidth: 0 }}>
               <div className="fw-bold fs-5 lh-1 text-dark" style={{ letterSpacing: "-0.5px" }}>
                 Eye Care <span style={{ color: "#00a896" }}>Optical</span>
               </div>
-              <small className="text-muted d-block fw-normal" style={{ fontSize: "0.68rem" }}>
+              <small className="text-muted d-none d-sm-block fw-normal" style={{ fontSize: "0.68rem" }}>
                 {t("brandSubtitle")}
               </small>
             </div>
@@ -222,6 +222,20 @@ const Header = ({ onOpenAppointment }) => {
                 </NavLink>
               </li>
             </ul>
+
+            {/* Mobile / Tablet Showroom Branches Display inside Menu */}
+            <div className="d-xl-none p-3 my-2 rounded-3 text-start bg-light border shadow-xs">
+              <div className="fw-bold text-dark d-flex align-items-center gap-2 mb-2">
+                <MapPin size={16} className="text-info" />
+                <span>Miraj Showroom Branches</span>
+              </div>
+              <div className="small text-muted mb-1">
+                <strong className="text-dark">1st Branch:</strong> {DEFAULT_STORE_SETTINGS.branch1}
+              </div>
+              <div className="small text-muted">
+                <strong className="text-dark">2nd Branch:</strong> {DEFAULT_STORE_SETTINGS.branch2}
+              </div>
+            </div>
 
             {/* Right Action CTA, Theme Toggle & Language Toggle */}
             <div className="d-none d-xl-flex align-items-center gap-2">

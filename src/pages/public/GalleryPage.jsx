@@ -12,7 +12,7 @@ const GALLERY_PHOTOS = [
   {
     title: "Computerized Eye Testing Suite",
     category: "Clinic",
-    branch: "Shivaji Maharaj Chowk Branch",
+    branch: "Chhatrapati Shivaji Maharaj Chowk Branch",
     image: "https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=800&q=80"
   },
   {

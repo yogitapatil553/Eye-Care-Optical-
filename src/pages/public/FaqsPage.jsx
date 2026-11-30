@@ -6,7 +6,7 @@ import { DEFAULT_STORE_SETTINGS } from "../../data/initialData";
 const FAQS_LIST = [
   {
     q: "Do I need an appointment for an eye test?",
-    a: "Walk-ins are always warmly welcomed at both our Kisan Chowk and Shivaji Maharaj Chowk branches in Miraj! However, you can also book your slot online or via WhatsApp to avoid waiting during peak festive hours."
+    a: "Walk-ins are always warmly welcomed at both our Kisan Chowk and Chhatrapati Shivaji Maharaj Chowk branches in Miraj! However, you can also book your slot online or via WhatsApp to avoid waiting during peak festive hours."
   },
   {
     q: "How long does a computerized eye check-up take?",
@@ -14,7 +14,7 @@ const FAQS_LIST = [
   },
   {
     q: "What are your two showroom branch addresses in Miraj?",
-    a: "Our 1st Branch is located at Laxmi Market, Kisan Chowk, Miraj. Our 2nd Branch is located at Chhatrapati Shivaji Maharaj Chowk, Dasara Chowk, Miraj. Both branches are open 7 days a week from 10:00 AM to 09:30 PM."
+    a: "Our 1st Branch is located at Laxmi Market, Kisan Chowk, Miraj. Our 2nd Branch is located at Chhatrapati Shivaji Maharaj Chowk, Dasara Chowk, Miraj. Both branches are open Monday to Saturday from 10:00 AM to 08:00 PM."
   },
   {
     q: "Can you fit new lenses into my existing frame?",

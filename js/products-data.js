@@ -13,7 +13,7 @@ const DEFAULT_SETTINGS = {
     address: "1st Branch: Laxmi Market, Kisan Chowk, Miraj | 2nd Branch: Chhatrapati Shivaji Maharaj Chowk, Dasara Chowk, Miraj",
     branch1: "Laxmi Market, Kisan Chowk, Miraj",
     branch2: "Chhatrapati Shivaji Maharaj Chowk, Dasara Chowk, Miraj",
-    timings: "Monday - Sunday: 10:00 AM - 09:30 PM",
+    timings: "Monday - Saturday: 10:00 AM - 08:00 PM",
     googleMapsEmbedUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d30560.180295147576!2d74.630000!3d16.825000!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc1230e70a8d39f%3A0x6bbf69022e37e9d7!2sMiraj%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin",
     googleMapsDirectionsUrl: "https://maps.google.com/?q=Eye+Care+Optical+Miraj"
 };
@@ -591,7 +591,7 @@ const EyeCareStore = {
 // Initialize or refresh settings with updated branches
 try {
     const existingSettings = localStorage.getItem("eyecare_settings");
-    if (!existingSettings || existingSettings.includes("Pune") || !existingSettings.includes("Miraj") || !existingSettings.includes("84291")) {
+    if (!existingSettings || existingSettings.includes("Pune") || !existingSettings.includes("Miraj") || !existingSettings.includes("84291") || !existingSettings.includes("Chhatrapati")) {
         EyeCareStore.saveSettings(DEFAULT_SETTINGS);
     }
 } catch (e) {

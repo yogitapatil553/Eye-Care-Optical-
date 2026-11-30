@@ -74,7 +74,7 @@ const Footer = () => {
               {/* Timings */}
               <div className="d-flex align-items-center gap-2 pt-1 border-top border-secondary border-opacity-25">
                 <Clock size={16} className="text-warning flex-shrink-0" />
-                <span>Open 7 Days: 10:00 AM - 09:30 PM</span>
+                <span>Mon - Sat: 10:00 AM - 08:00 PM</span>
               </div>
 
               {/* Phone & Email */}

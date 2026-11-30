@@ -13,7 +13,7 @@ export const DEFAULT_STORE_SETTINGS = {
   branch1: "Laxmi Market, Kisan Chowk, Miraj",
   branch2: "Chhatrapati Shivaji Maharaj Chowk, Dasara Chowk, Miraj",
   address: "1st Branch: Laxmi Market, Kisan Chowk, Miraj | 2nd Branch: Chhatrapati Shivaji Maharaj Chowk, Dasara Chowk, Miraj",
-  timings: "Monday - Sunday: 10:00 AM - 09:30 PM",
+  timings: "Monday - Saturday: 10:00 AM - 08:00 PM",
   googleMapsEmbedUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d30560.180295147576!2d74.630000!3d16.825000!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc1230e70a8d39f%3A0x6bbf69022e37e9d7!2sMiraj%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin",
   googleMapsDirectionsUrl: "https://maps.google.com/?q=Miraj+Maharashtra"
 };

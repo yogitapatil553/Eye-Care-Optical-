@@ -143,7 +143,7 @@ const ProductDetailsModal = ({ product, onClose }) => {
                 <div className="p-2 mb-3 rounded-2 bg-info bg-opacity-10 border border-info border-opacity-25 small text-dark d-flex align-items-start gap-2">
                   <MapPin size={16} className="text-info mt-1 flex-shrink-0" />
                   <div>
-                    Available for trial and prescription fitting at both our Miraj branches (Kisan Chowk & Shivaji Maharaj Chowk).
+                    Available for trial and prescription fitting at both our Miraj branches (Kisan Chowk & Chhatrapati Shivaji Maharaj Chowk).
                   </div>
                 </div>
 

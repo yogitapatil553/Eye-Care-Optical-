@@ -146,12 +146,12 @@ const HomePage = ({ onOpenAppointment }) => {
                     className="rounded-3 object-fit-contain"
                     style={{ maxHeight: "260px", width: "100%", maxWidth: "340px" }}
                   />
-                  <div className="pt-3 border-top border-light mt-3 d-flex justify-content-between align-items-center">
+                  <div className="pt-3 border-top border-light mt-3 d-flex flex-wrap gap-2 justify-content-center justify-content-sm-between align-items-center">
                     <span className="badge bg-primary bg-opacity-10 text-primary fw-bold px-3 py-1 rounded-pill">
                       100% Certified Optics
                     </span>
                     <span className="badge bg-success bg-opacity-10 text-success fw-bold px-3 py-1 rounded-pill">
-                      Kisan & Shivaji Chowk
+                      Kisan & Chhatrapati Shivaji Chowk
                     </span>
                   </div>
                 </div>
@@ -332,7 +332,7 @@ const HomePage = ({ onOpenAppointment }) => {
       {/* Product Categories Section */}
       <section className="py-5 bg-white">
         <div className="container">
-          <div className="d-flex justify-content-between align-items-end mb-4">
+          <div className="d-flex flex-wrap gap-2 justify-content-between align-items-end mb-4">
             <div>
               <span className="text-primary small fw-bold text-uppercase">{t("categoriesBadge")}</span>
               <h2 className="fw-bold text-dark mb-0">{t("categoriesTitle")}</h2>
@@ -487,7 +487,7 @@ const HomePage = ({ onOpenAppointment }) => {
                 </div>
               </div>
 
-              <div className="d-flex gap-2">
+              <div className="d-flex flex-wrap gap-2">
                 <a
                   href={`tel:${DEFAULT_STORE_SETTINGS.phone.replace(/\s+/g, "")}`}
                   className="btn btn-outline-primary rounded-pill px-4 d-flex align-items-center gap-2"

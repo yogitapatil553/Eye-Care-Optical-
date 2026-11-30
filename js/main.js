@@ -21,7 +21,95 @@ document.addEventListener("DOMContentLoaded", function () {
 
     // 6. Offer Coupon Copy Button
     initCouponCopy();
+
+    // 7. Hero Background Video Autoplay & Touch Unlock (Mobile, Tablet, Desktop)
+    initHeroBackgroundVideo();
 });
+
+/**
+ * Hero Background Video Controller
+ * Ensures 100% reliable autoplay and touch/tap wakeup across iOS Safari, Android Chrome, Tablets & Mobile
+ */
+function initHeroBackgroundVideo() {
+    const video = document.querySelector(".hero-cinematic-video");
+    if (!video) return;
+
+    // Direct DOM property enforcement for mobile devices
+    video.defaultMuted = true;
+    video.muted = true;
+    video.playsInline = true;
+    video.setAttribute("playsinline", "");
+    video.setAttribute("webkit-playsinline", "true");
+    video.setAttribute("x5-playsinline", "true");
+    video.setAttribute("muted", "");
+    video.playbackRate = 1.0;
+
+    // Ensure direct src fallback if empty
+    if (!video.src) {
+        const source = video.querySelector("source");
+        if (source && source.src) {
+            video.src = source.src;
+        } else {
+            video.src = "videos/hero-eye-optical.mp4";
+        }
+    }
+
+    const startPlayback = () => {
+        if (!video) return;
+        video.muted = true;
+        const p = video.play();
+        if (p !== undefined) {
+            p.catch(err => {
+                console.log("Video waiting for mobile tap/touch:", err?.message || err);
+            });
+        }
+    };
+
+    // 1. Initial attempt
+    startPlayback();
+
+    // 2. Play on loaded metadata and canplay
+    video.addEventListener("loadedmetadata", startPlayback);
+    video.addEventListener("canplay", startPlayback);
+
+    // 3. User interaction listener for mobile, tablet & desktop (Touch, Tap, Click, Pointer)
+    const onUserInteraction = () => {
+        if (video.paused) {
+            video.muted = true;
+            startPlayback();
+        }
+    };
+
+    // Listen on document, window, and specific containers
+    ["touchstart", "touchend", "pointerdown", "click"].forEach(evt => {
+        document.addEventListener(evt, onUserInteraction, { passive: true });
+        window.addEventListener(evt, onUserInteraction, { passive: true });
+    });
+
+    const heroSec = document.querySelector(".hero-section");
+    if (heroSec) {
+        heroSec.addEventListener("touchstart", onUserInteraction, { passive: true });
+        heroSec.addEventListener("click", onUserInteraction);
+    }
+
+    // 4. Auto resume when returning from another tab/app
+    document.addEventListener("visibilitychange", () => {
+        if (!document.hidden && video.paused) {
+            startPlayback();
+        }
+    });
+
+    // 5. Periodic check during first 5 seconds to catch video when network buffers
+    let attempts = 0;
+    const interval = setInterval(() => {
+        attempts++;
+        if (!video.paused || attempts > 10) {
+            clearInterval(interval);
+        } else {
+            startPlayback();
+        }
+    }, 500);
+}
 
 /**
  * Update phone, whatsapp and contact info across the page from EyeCareStore

@@ -121,7 +121,7 @@ const ContactPage = ({ onOpenAppointment }) => {
               <h3 className="h6 fw-bold text-dark mb-1">Working Hours</h3>
               <p className="text-muted small mb-2">
                 {DEFAULT_STORE_SETTINGS.timings}<br />
-                Open All 7 Days
+                Open Mon - Sat
               </p>
               <span className="badge bg-success bg-opacity-10 text-success border small mt-auto">
                 Open Today
